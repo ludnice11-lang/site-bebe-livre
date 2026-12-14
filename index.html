@@ -184,6 +184,28 @@
       <h2>Fases do desenvolvimento</h2>
       <p>Cada bebê tem o seu ritmo. As idades abaixo são apenas uma referência.</p>
 
+      <!-- Calculadora "Qual a fase do meu bebê?"
+           A <div> é uma "caixa" que agrupa tudo. O id é o nome que o CSS e o JavaScript vão usar. -->
+      <div id="calculadora-fase">
+        <h3>Qual a fase do meu bebê?</h3>
+
+        <!-- <label> é o texto que explica o campo.
+             O for="idade-bebe" liga o texto ao campo que tem id="idade-bebe":
+             clicar no texto já coloca o cursor dentro do campo. -->
+        <label for="idade-bebe">Idade do bebê (em meses):</label>
+
+        <!-- <input type="number"> = campo que só aceita números.
+             min e max dizem o menor e o maior número aceitos (0 a 36 meses = 3 anos).
+             placeholder é o texto clarinho que aparece quando o campo está vazio. -->
+        <input type="number" id="idade-bebe" min="0" max="36" placeholder="Ex.: 8">
+
+        <!-- O botão que a pessoa vai clicar. O JavaScript vai "escutar" esse clique. -->
+        <button type="button" id="botao-fase">Descobrir</button>
+
+        <!-- Parágrafo vazio por enquanto: o JavaScript vai escrever a resposta aqui dentro. -->
+        <p id="resultado-fase"></p>
+      </div>
+
       <article>
         <h3>0 a 6 meses</h3>
         <p>Descobre as próprias mãos, acompanha rostos e sons e começa a rolar. Deitado de costas num chão firme, se movimenta à vontade.</p>
