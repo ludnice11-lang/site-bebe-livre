@@ -422,8 +422,13 @@ article h3 {
   padding: 3rem;
 }
 
+/* ----- FOTO + TEXTO (Brincar livre e Curiosidade) -----
+   As duas seções têm o mesmo jeito: fotos de um lado, texto do outro.
+   Por isso cada regra vale para as duas (os nomes ficam separados por vírgula). */
+
 /* Foto e texto lado a lado: a foto ocupa 1 parte e o texto ocupa 2 partes */
-.brincar-conteudo {
+.brincar-conteudo,
+.curiosidade-conteudo {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 2rem;
@@ -431,35 +436,46 @@ article h3 {
 }
 
 /* Coluna das fotos: uma embaixo da outra, com espaço entre elas */
-.brincar-fotos {
+.brincar-fotos,
+.curiosidade-fotos {
   display: flex;
   flex-direction: column;                /* column = uma embaixo da outra */
   gap: 1rem;
 }
 
-.brincar-conteudo img {
+.brincar-conteudo img,
+.curiosidade-conteudo img {
   display: block;
   width: 100%;
   height: auto;
   border-radius: 16px;
 }
 
-.brincar-conteudo p {
+.brincar-conteudo p,
+.curiosidade-conteudo p {
   margin-top: 0;
 }
 
-/* Espaço entre os itens da lista e bolinha cor de terracota */
-.brincar-conteudo li {
+/* Espaço entre os itens da lista */
+.brincar-conteudo li,
+.curiosidade-conteudo li {
   margin-bottom: 0.6rem;
 }
 
+/* Só a cor das bolinhas muda: terracota no Brincar livre... */
 .brincar-conteudo li::marker {
   color: var(--terracota);
 }
 
+/* ...e vermelho na Curiosidade, como as do lencinho... ao contrário! */
+.curiosidade-conteudo li::marker {
+  color: #c0392b;
+}
+
 /* No celular, a foto fica em cima e o texto embaixo */
 @media (max-width: 640px) {
-  .brincar-conteudo {
+  .brincar-conteudo,
+  .curiosidade-conteudo {
     grid-template-columns: 1fr;
   }
 }
@@ -488,45 +504,6 @@ article h3 {
 
 #curiosidade h2 {
   margin-top: 0.8rem;
-}
-
-.curiosidade-conteudo {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 2rem;
-  align-items: start;                    /* foto e texto começam alinhados em cima */
-}
-
-.curiosidade-fotos {
-  display: flex;
-  flex-direction: column;                /* column = uma embaixo da outra */
-  gap: 1rem;
-}
-
-.curiosidade-conteudo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 16px;
-}
-
-.curiosidade-conteudo p {
-  margin-top: 0;
-}
-
-/* Espaço entre os itens da lista de benefícios e bolinha vermelha */
-.curiosidade-conteudo li {
-  margin-bottom: 0.6rem;
-}
-
-.curiosidade-conteudo li::marker {
-  color: #c0392b;                        /* bolinhas da lista em vermelho, como as do lencinho... ao contrário! */
-}
-
-@media (max-width: 640px) {
-  .curiosidade-conteudo {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* ----- PERGUNTAS FREQUENTES ----- */
