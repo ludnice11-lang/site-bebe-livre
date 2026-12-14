@@ -51,3 +51,12 @@ botaoFase.addEventListener("click", function () {
   // escreve a mensagem dentro do parágrafo vazio
   resultadoFase.textContent = mensagem;
 });
+
+// carregou numa tecla dentro do campo = roda isso
+// event = informações sobre o que aconteceu (por exemplo, qual tecla foi)
+campoIdade.addEventListener("keydown", function (event) {
+  // foi o Enter? finge um clique no botão, e o código de cima faz o resto
+  if (event.key === "Enter") {
+    botaoFase.click();
+  }
+});
