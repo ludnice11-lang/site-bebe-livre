@@ -45,6 +45,12 @@ h1, h2, h3 {
   line-height: 1.2;
 }
 
+/* Todos os links ficam verdes, em vez do azul padrão do navegador.
+   Os do menu e do rodapé têm regras próprias, mais abaixo, que os deixam brancos. */
+a {
+  color: var(--salvia-escuro);
+}
+
 /* ----- CABEÇALHO ----- */
 /* O cabeçalho tem duas "faixas": o nome (em cima, fundo branco)
    e o menu (embaixo, barra verde). Uma fica empilhada sobre a outra. */
@@ -370,10 +376,6 @@ figcaption {
   color: #6b655f;
 }
 
-.fonte a {
-  color: var(--salvia-escuro);
-}
-
 /* Visual de cartão: vale para os cartões (article) e para os itens do "No dia a dia" */
 article,
 #dia-a-dia li {
@@ -657,7 +659,24 @@ footer {
   color: var(--branco);
 }
 
-/* link do rodapé branco, pq o azul padrão some no fundo verde */
+/* link do rodapé branco, pq o verde dos links some no fundo verde */
 footer a {
   color: var(--branco);
+}
+
+/* ----- AJUSTES PARA TELEMÓVEL ----- */
+/* Fica no fim do arquivo de propósito: assim estas regras vêm depois
+   das que elas mudam, e ganham (no CSS, vale a que vem por último). */
+@media (max-width: 480px) {
+  /* Caixas brancas com menos espaço por dentro: sobra mais largura para o texto */
+  #texto,
+  #brincar-livre,
+  #curiosidade {
+    padding: 1.5rem;
+  }
+
+  /* Texto alinhado só à esquerda: num ecrã estreito, o justificado abre buracos entre as palavras */
+  #texto p {
+    text-align: left;
+  }
 }
