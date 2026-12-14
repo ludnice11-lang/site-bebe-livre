@@ -313,17 +313,35 @@ figcaption {
   color: var(--salvia-escuro);
 }
 
-/* Os cartões das fases mudam aos poucos quando começam ou deixam de brilhar */
+/* Os cartões das fases começam escondidos: só aparecem depois de usar a calculadora */
 #fases article {
-  transition: transform 0.4s, box-shadow 0.4s, border-color 0.4s;
+  display: none;                         /* none = não aparece nem ocupa espaço */
 }
 
-/* O cartão da fase do bebé: o JavaScript coloca a classe "fase-destaque" nele.
-   Ele cresce um pouco, a faixinha fica terracota e ganha um brilho à volta. */
-#fases article.fase-destaque {
-  transform: scale(1.05);                /* scale = tamanho; 1.05 = 5% maior */
+/* O cartão da fase do bebé: o JavaScript coloca a classe "fase-visivel" nele.
+   Ele aparece no meio, ocupando a linha toda (até 480px de largura). */
+#fases article.fase-visivel {
+  display: block;
+  grid-column: 1 / -1;
+  justify-self: center;                  /* fica centrado na linha */
+  width: 100%;
+  max-width: 480px;
   border-top-color: var(--terracota);
-  box-shadow: 0 0 0 3px var(--terracota), 0 8px 24px rgba(201, 139, 107, 0.45);
+  animation: aparecer 0.4s;              /* usa a animação "aparecer", que dura 0,4 segundo */
+}
+
+/* @keyframes = os passos de uma animação.
+   from = como começa (transparente e um pouco mais abaixo);
+   to = como termina (visível e no lugar certo). */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Cartões das abordagens: a fonte fica sempre no pé do cartão.

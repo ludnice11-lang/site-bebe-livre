@@ -34,7 +34,7 @@ botaoFase.addEventListener("click", function () {
 
   // let = variável que pode mudar de valor (const não pode)
   let mensagem;
-  // id do cartão que vai brilhar; "" (vazio) = nenhum
+  // id do cartão que vai aparecer; "" (vazio) = nenhum
   let idCartao = "";
 
   // campo vazio ou número fora de 0 a 36? pede de novo
@@ -57,16 +57,16 @@ botaoFase.addEventListener("click", function () {
   // escreve a mensagem dentro do parágrafo vazio
   resultadoFase.textContent = mensagem;
 
-  // apaga o brilho de antes (se algum cartão já estava a brilhar)
+  // esconde o cartão de antes (se algum já estava à mostra)
   // querySelector = procura o 1º elemento que tem essa classe
-  const cartaoAntigo = document.querySelector(".fase-destaque");
+  const cartaoAntigo = document.querySelector(".fase-visivel");
   if (cartaoAntigo) {
-    cartaoAntigo.classList.remove("fase-destaque");
+    cartaoAntigo.classList.remove("fase-visivel");
   }
 
-  // acende o cartão novo (se a idade era válida)
+  // mostra o cartão novo (se a idade era válida)
   if (idCartao !== "") {
-    document.getElementById(idCartao).classList.add("fase-destaque");
+    document.getElementById(idCartao).classList.add("fase-visivel");
   }
 });
 
