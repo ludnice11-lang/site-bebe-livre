@@ -313,6 +313,19 @@ figcaption {
   color: var(--salvia-escuro);
 }
 
+/* Os cartões das fases mudam aos poucos quando começam ou deixam de brilhar */
+#fases article {
+  transition: transform 0.4s, box-shadow 0.4s, border-color 0.4s;
+}
+
+/* O cartão da fase do bebé: o JavaScript coloca a classe "fase-destaque" nele.
+   Ele cresce um pouco, a faixinha fica terracota e ganha um brilho à volta. */
+#fases article.fase-destaque {
+  transform: scale(1.05);                /* scale = tamanho; 1.05 = 5% maior */
+  border-top-color: var(--terracota);
+  box-shadow: 0 0 0 3px var(--terracota), 0 8px 24px rgba(201, 139, 107, 0.45);
+}
+
 /* Cartões das abordagens: a fonte fica sempre no pé do cartão.
    display: flex + flex-direction: column empilha o conteúdo de cima para baixo;
    margin-top: auto "empurra" a fonte para o fim do cartão,

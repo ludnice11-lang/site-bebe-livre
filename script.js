@@ -34,22 +34,40 @@ botaoFase.addEventListener("click", function () {
 
   // let = variável que pode mudar de valor (const não pode)
   let mensagem;
+  // id do cartão que vai brilhar; "" (vazio) = nenhum
+  let idCartao = "";
 
   // campo vazio ou número fora de 0 a 36? pede de novo
   if (campoIdade.value === "" || meses < 0 || meses > 36) {
     mensagem = "Escreva uma idade entre 0 e 36 meses.";
   } else if (meses < 6) {
     mensagem = "0 a 6 meses: fase de descobrir as mãos, os rostos e os sons. 🤲";
+    idCartao = "fase-1";
   } else if (meses < 12) {
     mensagem = "6 a 12 meses: fase de rastejar, gatinhar e explorar objetos. 🧸";
+    idCartao = "fase-2";
   } else if (meses < 24) {
     mensagem = "1 a 2 anos: fase dos primeiros passos e de querer participar em tudo. 👣";
+    idCartao = "fase-3";
   } else {
     mensagem = "2 a 3 anos: fase de falar muito e de querer fazer tudo sozinho. 💬";
+    idCartao = "fase-4";
   }
 
   // escreve a mensagem dentro do parágrafo vazio
   resultadoFase.textContent = mensagem;
+
+  // apaga o brilho de antes (se algum cartão já estava a brilhar)
+  // querySelector = procura o 1º elemento que tem essa classe
+  const cartaoAntigo = document.querySelector(".fase-destaque");
+  if (cartaoAntigo) {
+    cartaoAntigo.classList.remove("fase-destaque");
+  }
+
+  // acende o cartão novo (se a idade era válida)
+  if (idCartao !== "") {
+    document.getElementById(idCartao).classList.add("fase-destaque");
+  }
 });
 
 // carregou numa tecla dentro do campo = roda isso
