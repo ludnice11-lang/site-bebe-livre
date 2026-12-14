@@ -18,3 +18,37 @@ window.addEventListener("scroll", function () {
 botaoTopo.addEventListener("click", function () {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
+
+
+// ===== CALCULADORA: QUAL A FASE DO MEU BEBÊ? =====
+
+// pega o campo, o botão e o parágrafo da resposta pelo id
+const campoIdade = document.getElementById("idade-bebe");
+const botaoFase = document.getElementById("botao-fase");
+const resultadoFase = document.getElementById("resultado-fase");
+
+// clicou em "Descobrir" = roda isso
+botaoFase.addEventListener("click", function () {
+  // .value = o que foi digitado (vem como texto)
+  // Number() transforma o texto em número, pra poder comparar
+  const meses = Number(campoIdade.value);
+
+  // let = variável que pode mudar de valor (const não pode)
+  let mensagem;
+
+  // campo vazio ou número fora de 0 a 36? pede de novo
+  if (campoIdade.value === "" || meses < 0 || meses > 36) {
+    mensagem = "Digite uma idade entre 0 e 36 meses.";
+  } else if (meses < 6) {
+    mensagem = "0 a 6 meses: fase de descobrir as mãos, os rostos e os sons. 🤲";
+  } else if (meses < 12) {
+    mensagem = "6 a 12 meses: fase de rastejar, engatinhar e explorar objetos. 🧸";
+  } else if (meses < 24) {
+    mensagem = "1 a 2 anos: fase dos primeiros passos e de querer participar de tudo. 👣";
+  } else {
+    mensagem = "2 a 3 anos: fase de falar muito e querer fazer tudo sozinho. 💬";
+  }
+
+  // escreve a mensagem dentro do parágrafo vazio
+  resultadoFase.textContent = mensagem;
+});
