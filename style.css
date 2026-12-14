@@ -306,7 +306,7 @@ figcaption {
   transform: translateY(-2px);           /* translateY = mover na vertical; -2px = subir 2 pixels */
 }
 
-/* O parágrafo da resposta (por enquanto vazio) */
+/* O parágrafo da resposta: o JavaScript escreve a fase aqui dentro */
 #resultado-fase {
   margin-bottom: 0;
   font-weight: 600;

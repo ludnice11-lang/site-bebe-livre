@@ -12,4 +12,4 @@ Escolhi falar sobre um assunto que conheço bem: a **educação**. O site fala d
 
 - **HTML** para a estrutura e o conteúdo das páginas
 - **CSS** para as cores, a organização na tela e as animações
-- **JavaScript** para o botão de voltar ao topo
+- **JavaScript** para o botão de voltar ao topo e a calculadora "Qual a fase do meu bebê?"
