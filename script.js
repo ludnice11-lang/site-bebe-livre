@@ -20,7 +20,7 @@ botaoTopo.addEventListener("click", function () {
 });
 
 
-// ===== CALCULADORA: QUAL A FASE DO MEU BEBÊ? =====
+// ===== CALCULADORA: QUAL A FASE DO MEU BEBÉ? =====
 
 const campoIdade = document.getElementById("idade-bebe");
 const botaoFase = document.getElementById("botao-fase");
@@ -37,15 +37,15 @@ botaoFase.addEventListener("click", function () {
 
   // campo vazio ou número fora de 0 a 36? pede de novo
   if (campoIdade.value === "" || meses < 0 || meses > 36) {
-    mensagem = "Digite uma idade entre 0 e 36 meses.";
+    mensagem = "Escreva uma idade entre 0 e 36 meses.";
   } else if (meses < 6) {
     mensagem = "0 a 6 meses: fase de descobrir as mãos, os rostos e os sons. 🤲";
   } else if (meses < 12) {
-    mensagem = "6 a 12 meses: fase de rastejar, engatinhar e explorar objetos. 🧸";
+    mensagem = "6 a 12 meses: fase de rastejar, gatinhar e explorar objetos. 🧸";
   } else if (meses < 24) {
-    mensagem = "1 a 2 anos: fase dos primeiros passos e de querer participar de tudo. 👣";
+    mensagem = "1 a 2 anos: fase dos primeiros passos e de querer participar em tudo. 👣";
   } else {
-    mensagem = "2 a 3 anos: fase de falar muito e querer fazer tudo sozinho. 💬";
+    mensagem = "2 a 3 anos: fase de falar muito e de querer fazer tudo sozinho. 💬";
   }
 
   // escreve a mensagem dentro do parágrafo vazio

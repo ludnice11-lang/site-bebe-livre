@@ -1,5 +1,5 @@
 /* =========================================================
-   ESTILO DO SITE "BEBÊ LIVRE"
+   ESTILO DO SITE "BEBÉ LIVRE"
    Cores suaves e naturais: creme, verde-sálvia e terracota
    ========================================================= */
 
@@ -57,7 +57,7 @@ header {
 header h1 {
   margin: 0;
   padding: 1rem 2rem;                    /* espaço interno: 1rem em cima/baixo, 2rem nos lados */
-  font-size: 3.4rem;                     /* tamanho do nome "Bebê Livre" */
+  font-size: 3.4rem;                     /* tamanho do nome "Bebé Livre" */
   font-family: "Baloo 2", sans-serif;    /* letra redondinha (vem do Google Fonts, ligada no HTML) */
   font-weight: 800;                      /* bem negrito: 400 é normal, 700 é negrito, 800 é mais ainda */
   display: flex;
