@@ -319,13 +319,10 @@ figcaption {
 }
 
 /* O cartão da fase do bebé: o JavaScript coloca a classe "fase-visivel" nele.
-   Ele aparece no meio, ocupando a linha toda (até 480px de largura). */
+   Ele aparece ocupando a linha toda, de ponta a ponta, como a calculadora. */
 #fases article.fase-visivel {
   display: block;
   grid-column: 1 / -1;
-  justify-self: center;                  /* fica centrado na linha */
-  width: 100%;
-  max-width: 480px;
   border-top-color: var(--terracota);
   animation: aparecer 0.4s;              /* usa a animação "aparecer", que dura 0,4 segundo */
 }
