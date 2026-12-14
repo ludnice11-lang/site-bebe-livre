@@ -22,7 +22,6 @@ botaoTopo.addEventListener("click", function () {
 
 // ===== CALCULADORA: QUAL A FASE DO MEU BEBÊ? =====
 
-// pega o campo, o botão e o parágrafo da resposta pelo id
 const campoIdade = document.getElementById("idade-bebe");
 const botaoFase = document.getElementById("botao-fase");
 const resultadoFase = document.getElementById("resultado-fase");

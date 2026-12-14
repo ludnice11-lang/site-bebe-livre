@@ -163,7 +163,7 @@ figcaption {
   /* Caixa branca atrás do título e do texto, para destacar e facilitar a leitura */
   background-color: var(--branco);
   border-radius: 24px;                   /* cantos arredondados, como a caixa da curiosidade */
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); /* sombra bem leve, igual à dos cartões */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
   padding: 3rem;                         /* espaço entre a borda da caixa e o texto */
 }
 
@@ -235,10 +235,10 @@ figcaption {
    numa faixa branca, em negrito, com uma linha cor de terracota na esquerda */
 #fases > p {
   background-color: var(--branco);
-  padding: 1rem 1.5rem;                  /* espaço entre a borda da faixa e o texto */
-  border-radius: 12px;                   /* cantos arredondados */
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
   border-left: 4px solid var(--terracota);
-  font-weight: 700;                      /* negrito */
+  font-weight: 700;
   margin-top: 0;
 }
 
@@ -247,7 +247,7 @@ figcaption {
 /* A caixa da calculadora: ocupa a linha inteira da grade (de ponta a ponta),
    com o mesmo visual de cartão branco do resto do site. */
 #calculadora-fase {
-  grid-column: 1 / -1;                   /* 1 / -1 = da primeira até a última coluna */
+  grid-column: 1 / -1;
   background-color: var(--branco);
   padding: 1.5rem;
   border-radius: 16px;
@@ -289,17 +289,17 @@ figcaption {
   margin-left: 0.5rem;
   font-size: 1rem;
   font-family: inherit;
-  font-weight: 600;                      /* letra um pouco mais grossa, igual às abas do menu */
+  font-weight: 600;
   border: none;
-  border-radius: 999px;                  /* formato de pílula, igual às abas do menu */
+  border-radius: 999px;
   background-color: var(--salvia-escuro);
   color: var(--branco);
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12); /* sombrinha leve: o botão parece "saltar" da página */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
   cursor: pointer;                       /* o cursor vira uma "mãozinha" em cima do botão */
-  transition: background-color 0.2s, transform 0.2s; /* cor e movimento mudam devagarinho */
+  transition: background-color 0.2s, transform 0.2s; /* transition = a mudança acontece aos poucos, e não de repente */
 }
 
-/* Quando o mouse passa por cima: o botão clareia e sobe um tiquinho */
+/* O botão clareia e sobe um tiquinho */
 #botao-fase:hover {
   background-color: var(--salvia);
   transform: translateY(-2px);           /* translateY = mover na vertical; -2px = subir 2 pixels */
@@ -348,7 +348,7 @@ figcaption {
 article {
   background-color: var(--branco);
   padding: 1.5rem;
-  border-radius: 16px;                   /* cantos arredondados: visual suave */
+  border-radius: 16px;
   border-top: 4px solid var(--salvia);   /* faixinha verde no topo do cartão */
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
@@ -361,11 +361,11 @@ article h3 {
 
 /* A lista vira uma grade com 4 cartões lado a lado */
 #dia-a-dia ul {
-  list-style: none;                      /* tira as bolinhas da lista */
+  list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr); /* 4 colunas iguais */
-  gap: 1.5rem;                           /* espaço entre os cartões */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
 }
 
 /* Cada item da lista vira um cartão branco, igual aos das fases */
@@ -373,15 +373,13 @@ article h3 {
   background-color: var(--branco);
   padding: 1.5rem;
   border-radius: 16px;
-  border-top: 4px solid var(--salvia);   /* faixinha verde no topo */
+  border-top: 4px solid var(--salvia);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
   cursor: default;
 
-  /* transition = a mudança acontece aos poucos (em 0,3 segundo), e não de repente */
   transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
 }
 
-/* :hover = quando o mouse passa por cima do cartão */
 #dia-a-dia li:hover {
   transform: translateY(-8px);           /* o cartão sobe 8 pixels */
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12); /* a sombra fica maior: parece que ele "flutua" */
@@ -419,9 +417,9 @@ article h3 {
    igual à caixa do texto principal */
 #brincar-livre {
   background-color: var(--branco);
-  border-radius: 24px;                   /* cantos arredondados */
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); /* sombra bem leve */
-  padding: 3rem;                         /* espaço entre a borda da caixa e o conteúdo */
+  border-radius: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 3rem;
 }
 
 /* Foto e texto lado a lado: a foto ocupa 1 parte e o texto ocupa 2 partes */
@@ -442,8 +440,8 @@ article h3 {
 .brincar-conteudo img {
   display: block;
   width: 100%;
-  height: auto;                          /* mantém a proporção da foto, sem esticar */
-  border-radius: 16px;                   /* cantos arredondados, como as outras fotos */
+  height: auto;
+  border-radius: 16px;
 }
 
 .brincar-conteudo p {
@@ -492,7 +490,6 @@ article h3 {
   margin-top: 0.8rem;
 }
 
-/* Foto e texto lado a lado: a foto ocupa 1 parte e o texto ocupa 2 partes */
 .curiosidade-conteudo {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -500,7 +497,6 @@ article h3 {
   align-items: start;                    /* foto e texto começam alinhados em cima */
 }
 
-/* Coluna das fotos: empilhadas de cima para baixo, com espaço entre elas */
 .curiosidade-fotos {
   display: flex;
   flex-direction: column;                /* column = uma embaixo da outra */
@@ -527,7 +523,6 @@ article h3 {
   color: #c0392b;                        /* bolinhas da lista em vermelho, como as do lencinho... ao contrário! */
 }
 
-/* No celular, a foto fica em cima e o texto embaixo */
 @media (max-width: 640px) {
   .curiosidade-conteudo {
     grid-template-columns: 1fr;
@@ -541,7 +536,7 @@ article h3 {
   background-color: var(--branco);
   border-radius: 16px;
   padding: 1rem 1.5rem;
-  margin-bottom: 1rem;                   /* espaço entre um cartão e outro */
+  margin-bottom: 1rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
@@ -551,7 +546,7 @@ article h3 {
   display: flex;                         /* bolinha e pergunta lado a lado */
   align-items: center;                   /* alinhadas pelo meio */
   gap: 0.8rem;                           /* espaço entre a bolinha e a pergunta */
-  cursor: pointer;                       /* o mouse vira "mãozinha" */
+  cursor: pointer;
   font-weight: 600;
   color: var(--salvia-escuro);
 }
@@ -577,7 +572,7 @@ article h3 {
   display: flex;                         /* estas 3 linhas centralizam a seta dentro da bolinha */
   align-items: center;
   justify-content: center;
-  transition: transform 0.3s, background-color 0.3s; /* gira e muda de cor aos poucos */
+  transition: transform 0.3s, background-color 0.3s; /* gira e muda de cor */
 }
 
 /* Mouse por cima da pergunta: a bolinha fica cor de terracota, igual ao botão "voltar ao topo" */
@@ -647,17 +642,17 @@ cite {
   width: 3rem;
   height: 3rem;
   border: none;
-  border-radius: 50%;                    /* 50% = círculo */
+  border-radius: 50%;
   background-color: var(--salvia-escuro);
   color: var(--branco);
   font-size: 1.4rem;
-  cursor: pointer;                       /* o mouse vira "mãozinha" */
+  cursor: pointer;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 
   /* Começa invisível */
   opacity: 0;                            /* 0 = transparente, 1 = totalmente visível */
   visibility: hidden;                    /* escondido de verdade: não dá para clicar */
-  transition: opacity 0.3s, visibility 0.3s; /* aparece e some aos poucos, em 0,3 segundo */
+  transition: opacity 0.3s, visibility 0.3s; /* aparece e some */
 }
 
 /* Quando o JavaScript coloca a classe "visivel", o botão aparece */
