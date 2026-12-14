@@ -242,6 +242,72 @@ figcaption {
   margin-top: 0;
 }
 
+/* ----- CALCULADORA "QUAL A FASE DO MEU BEBÊ?" ----- */
+
+/* A caixa da calculadora: ocupa a linha inteira da grade (de ponta a ponta),
+   com o mesmo visual de cartão branco do resto do site. */
+#calculadora-fase {
+  grid-column: 1 / -1;                   /* 1 / -1 = da primeira até a última coluna */
+  background-color: var(--branco);
+  padding: 1.5rem;
+  border-radius: 16px;
+  border-top: 4px solid var(--terracota); /* faixinha terracota: diferente dos cartões verdes */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-align: center;                    /* centraliza o conteúdo */
+}
+
+#calculadora-fase h3 {
+  margin-top: 0;
+}
+
+/* O texto "Idade do bebê (em meses):" */
+#calculadora-fase label {
+  margin-right: 0.5rem;                  /* espacinho entre o texto e o campo */
+}
+
+/* O campo onde se digita a idade */
+#idade-bebe {
+  width: 5rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;                  /* inherit = "herda", usa a mesma fonte do resto da página */
+  border: 2px solid var(--salvia);
+  border-radius: 8px;
+}
+
+/* Quando o campo está selecionado (com o cursor dentro),
+   a borda fica mais escura para mostrar onde a pessoa está digitando. */
+#idade-bebe:focus {
+  outline: none;                         /* tira o contorno padrão do navegador */
+  border-color: var(--salvia-escuro);
+}
+
+/* O botão "Descobrir" */
+#botao-fase {
+  padding: 0.5rem 1.2rem;
+  margin-left: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--salvia-escuro);
+  color: var(--branco);
+  cursor: pointer;                       /* o cursor vira uma "mãozinha" em cima do botão */
+  transition: background-color 0.2s;     /* a cor muda devagarinho, não de uma vez */
+}
+
+/* Quando o mouse passa por cima, o botão fica um pouco mais claro */
+#botao-fase:hover {
+  background-color: var(--salvia);
+}
+
+/* O parágrafo da resposta (por enquanto vazio) */
+#resultado-fase {
+  margin-bottom: 0;
+  font-weight: 600;
+  color: var(--salvia-escuro);
+}
+
 /* Cartões das abordagens: a fonte fica sempre no pé do cartão.
    display: flex + flex-direction: column empilha o conteúdo de cima para baixo;
    margin-top: auto "empurra" a fonte para o fim do cartão,
