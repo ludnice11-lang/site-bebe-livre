@@ -272,7 +272,8 @@ figcaption {
   font-size: 1rem;
   font-family: inherit;                  /* inherit = "herda", usa a mesma fonte do resto da página */
   border: 2px solid var(--salvia);
-  border-radius: 8px;
+  border-radius: 999px;                  /* redondinho também, para combinar com o botão */
+  text-align: center;                    /* o número fica no meio do campo */
 }
 
 /* Quando o campo está selecionado (com o cursor dentro),
@@ -284,21 +285,24 @@ figcaption {
 
 /* O botão "Descobrir" */
 #botao-fase {
-  padding: 0.5rem 1.2rem;
+  padding: 0.55rem 1.6rem;               /* mais espaço nos lados: o botão fica mais "gordinho" */
   margin-left: 0.5rem;
   font-size: 1rem;
   font-family: inherit;
+  font-weight: 600;                      /* letra um pouco mais grossa, igual às abas do menu */
   border: none;
-  border-radius: 8px;
+  border-radius: 999px;                  /* formato de pílula, igual às abas do menu */
   background-color: var(--salvia-escuro);
   color: var(--branco);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12); /* sombrinha leve: o botão parece "saltar" da página */
   cursor: pointer;                       /* o cursor vira uma "mãozinha" em cima do botão */
-  transition: background-color 0.2s;     /* a cor muda devagarinho, não de uma vez */
+  transition: background-color 0.2s, transform 0.2s; /* cor e movimento mudam devagarinho */
 }
 
-/* Quando o mouse passa por cima, o botão fica um pouco mais claro */
+/* Quando o mouse passa por cima: o botão clareia e sobe um tiquinho */
 #botao-fase:hover {
   background-color: var(--salvia);
+  transform: translateY(-2px);           /* translateY = mover na vertical; -2px = subir 2 pixels */
 }
 
 /* O parágrafo da resposta (por enquanto vazio) */
